@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar Karyawan — Sistem Manajemen Kerja</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+  <div class="container">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="left">
+      <div class="brand-icon"> <ion-icon name="shield-checkmark-outline"></ion-icon> </div>
+      <h1>Daftar Karyawan</h1>
+      <p class="lead">Tambahkan akun karyawan untuk akses sistem absensi dan manajemen tugas.</p>
+    </div>
+
+    <div class="right">
+      <div class="card">
+        <h2>Daftar</h2>
+        <p class="subtitle">Isi data karyawan untuk membuat akun.</p>
+        <form id="register-form">
+          <div id="register-message" class="message" style="margin-bottom:8px;color:#b33;display:none"></div>
+
+          <div class="input-box">
+            <span class="icon"><ion-icon name="person-outline"></ion-icon></span>
+            <input name="name" type="text" placeholder="Nama lengkap" required>
+            <label>Nama</label>
+          </div>
+
+          <div class="input-box">
+            <span class="icon"><ion-icon name="mail-outline"></ion-icon></span>
+            <input name="email" type="email" placeholder="email@contoh.com" required>
+            <label>Alamat Email</label>
+          </div>
+
+          <div class="input-box">
+            <span class="icon"><ion-icon name="briefcase-outline"></ion-icon></span>
+            <select name="role" required class="select-field">
+              <option value="" selected hidden></option>
+              <option value="staff">Staff</option>
+              <option value="manager">Manager</option>
+              <option value="admin">Admin</option>
+            </select>
+            <label>Jabatan</label>
+          </div>
+
+          <div class="input-box">
+            <span class="icon"><ion-icon name="lock-closed-outline"></ion-icon></span>
+            <input name="password" type="password" placeholder="Kata sandi" required>
+            <label>Kata Sandi</label>
+          </div>
+
+          <div class="input-box">
+            <span class="icon"><ion-icon name="lock-closed-outline"></ion-icon></span>
+            <input name="password2" type="password" placeholder="Konfirmasi kata sandi" required>
+            <label>Konfirmasi</label>
+          </div>
+
+          <button type="submit" class="btn">Daftar</button>
+
+          <p class="bottom">Sudah punya akun? <a href="login.html">Masuk</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="../assets/js/auth.js"></script>
+</body>
+</html>

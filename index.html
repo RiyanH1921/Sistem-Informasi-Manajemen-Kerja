@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistem Informasi Manajemen Kerja</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css" />
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <div class="brand-icon"> <ion-icon name="shield-checkmark-outline"></ion-icon> </div>
+      <h1>Sistem Manajemen Kerja</h1>
+      <p class="lead">Partner produktivitas Anda untuk mengelola absensi, tugas, dan laporan secara mudah dan terpusat.</p>
+
+      <ul class="features">
+        <li><span class="feature-icon"><ion-icon name="lock-closed-outline"></ion-icon></span>
+            <div><strong>Secure Access</strong><div class="muted">Protected login</div></div></li>
+        <li><span class="feature-icon"><ion-icon name="cloud-download-outline"></ion-icon></span>
+            <div><strong>Rekap Cepat</strong><div class="muted">Laporan kehadiran otomatis</div></div></li>
+      </ul>
+    </div>
+
+    <div class="right">
+      <div class="card">
+        <h2>Masuk</h2>
+        <p class="subtitle">Selamat datang kembali! Klik tombol di bawah untuk masuk ke halaman login penuh.</p>
+        <form>
+          <div class="input-box">
+            <span class="icon"><ion-icon name="mail-outline"></ion-icon></span>
+            <input type="email" placeholder="you@example.com" required>
+            <label>Alamat Email</label>
+          </div>
+          <div class="input-box">
+            <span class="icon"><ion-icon name="lock-closed-outline"></ion-icon></span>
+            <input type="password" placeholder="Enter your password" required>
+            <label>Kata Sandi</label>
+          </div>
+          <div class="remember-forgot">
+            <label><input type="checkbox"> Ingat saya</label>
+            <a href="auth/forgot-password.html">Lupa kata sandi?</a>
+          </div>
+          <button type="button" onclick="location.href='auth/login.html'" class="btn">Masuk</button>
+
+          <div class="divider"><span>Atau lanjutkan dengan</span></div>
+
+          <div class="socials">
+            <button class="social google"> <ion-icon name="logo-google"></ion-icon> Google</button>
+            <button class="social gmail"> <img src="assets/img/gmail.svg" class="social-icon" alt="Gmail"> Gmail</button>
+          </div>
+
+          <p class="bottom">Belum punya akun? <a href="auth/register.html">Daftar karyawan</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

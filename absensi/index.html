@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Absensi — Sistem Manajemen Kerja</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <div class="brand-icon"> <ion-icon name="people-outline"></ion-icon> </div>
+      <h1>Absensi</h1>
+      <p class="lead">Catat kehadiran harian Anda dengan cepat.</p>
+    </div>
+    <div class="right">
+      <div class="card">
+        <h2>Form Absensi</h2>
+        <p class="subtitle">Tekan Check In saat datang, Check Out saat pulang.</p>
+
+        <div id="absensi-area">
+          <p>Selamat datang, <span id="user-email"></span></p>
+          <div style="display:flex;gap:10px;margin:12px 0">
+            <button id="check-in" class="btn">Check In</button>
+            <button id="check-out" class="btn">Check Out</button>
+            <button id="logout" class="btn" style="background:#ddd;color:#222">Keluar</button>
+          </div>
+          <div id="attendance-log"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../assets/js/auth.js"></script>
+</body>
+</html>
