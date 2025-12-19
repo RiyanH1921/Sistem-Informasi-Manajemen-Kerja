@@ -72,6 +72,8 @@ body{
 .divider::before,.divider::after{content:'';height:1px;background:#eee;position:absolute;top:50%;width:40%}
 .divider::before{left:0}
 .divider::after{right:0}
+/* hide the lines when .no-lines is applied */
+.divider.no-lines::before, .divider.no-lines::after{display:none}
 .socials{display:flex;gap:12px;justify-content:space-between;margin-bottom:12px}
 .social{flex:1;padding:10px 12px;border-radius:10px;background:#fff;border:1px solid #eaeaea;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;font-weight:600}
 .social.google{color:#db4437}
